@@ -6,11 +6,11 @@
 
 要在 Cloudflare 上设置属于你自己的 Uptimeflare：
 
-1. 在 [[Cloudflare API Tokens](https://dash.cloudflare.com/profile/api-tokens)](https://dash.cloudflare.com/profile/api-tokens) 页面创建一个 API Token，选择 `Edit Cloudflare Workers` 模板。
+1. 选择 `Edit Cloudflare Workers` ，使用模板在 [Cloudflare API Tokens](https://dash.cloudflare.com/profile/api-tokens)页面创建一个 API Token。
 
    ![创建 Cloudflare API Token](https://github.com/lyc8503/UptimeFlare/assets/36782264/a4e2ba57-6cae-49c0-a82a-e6dd0a141505)
 
-2. 通过点击 `Use this template`，将 [[此仓库](https://github.com/lyc8503/UptimeFlare)](https://github.com/lyc8503/UptimeFlare) 复制到你的账户中。如果不希望别人看到你的监控定义，可以选择将其设置为私有。（你可以直接在仓库中包含你的 Token）。
+2. 通过点击 `Use this template`，将 [此仓库](https://github.com/lyc8503/UptimeFlare) 复制到你的账户中。如果不希望别人看到你的监控定义，可以选择将其设置为私有。（你可以直接在仓库中包含你的 Token）。
 
    ![创建自己的仓库](https://github.com/lyc8503/UptimeFlare/assets/36782264/424d7be4-fec9-4c62-8efe-2ba486084111)
 
