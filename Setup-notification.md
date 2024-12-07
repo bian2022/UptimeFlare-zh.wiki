@@ -1,8 +1,8 @@
 ## Apprise（通知工具）
 
-目前，UptimeFlare 使用 [[Apprise](https://github.com/caronc/apprise)](https://github.com/caronc/apprise) 发送通知，支持 100 多种通知渠道。
+目前，UptimeFlare 使用 [Apprise](https://github.com/caronc/apprise) 发送通知，支持 100 多种通知渠道。
 
-然而，Apprise 库是用 Python 编写的，而 Cloudflare 最近发布的 Python Worker [[在部署 Apprise 时仍存在问题](https://github.com/lyc8503/apprise_vercel/issues/1#issuecomment-2123283890)](https://github.com/lyc8503/apprise_vercel/issues/1#issuecomment-2123283890)。因此，我们目前使用 Vercel 的无服务器部署，此部分可能在未来会有所变化。你也可以自行部署 [[Apprise API](https://github.com/caronc/apprise-api)](https://github.com/caronc/apprise-api)。
+然而，Apprise 库是用 Python 编写的，而 Cloudflare 最近发布的 Python Worker [在部署 Apprise 时仍存在问题](https://github.com/lyc8503/apprise_vercel/issues/1#issuecomment-2123283890)。因此，我们目前使用 Vercel 的无服务器部署，此部分可能在未来会有所变化。你也可以自行部署 [Apprise API](https://github.com/caronc/apprise-api)。
 
 ### 配置方法：
 
@@ -12,7 +12,7 @@
 2. 部署完成后，你将获得一个类似 `https://testapprise-lyc8503s-projects.vercel.app/` 的链接，在其后添加 `/notify`，即为 Apprise API 服务器链接：  
    `https://testapprise-lyc8503s-projects.vercel.app/notify`
 
-3. 根据 [[Apprise 的 wiki 文档](https://github.com/caronc/apprise/wiki)](https://github.com/caronc/apprise/wiki) 编写用于发送通知的 URL。文档中详细说明了如何设置每种通知渠道。  
+3. 根据 [Apprise 的 wiki 文档](https://github.com/caronc/apprise/wiki) 编写用于发送通知的 URL。文档中详细说明了如何设置每种通知渠道。  
    例如，对于 Telegram，你的 URL 格式为：`tgram://botToken/chatId`
 
 4. 在 `workerConfig.notification` 配置中填写如下内容：  
